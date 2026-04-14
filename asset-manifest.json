@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Korea/static/css/main.d8ec779e.css",
+    "main.js": "/Korea/static/js/main.20dbcdbe.js",
+    "index.html": "/Korea/index.html",
+    "main.d8ec779e.css.map": "/Korea/static/css/main.d8ec779e.css.map",
+    "main.20dbcdbe.js.map": "/Korea/static/js/main.20dbcdbe.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d8ec779e.css",
+    "static/js/main.20dbcdbe.js"
+  ]
+}
